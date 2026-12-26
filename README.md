@@ -2,11 +2,11 @@
 
 # 👋 Hi there, I'm Rimsha Ali (`@rimshaali0001`)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Engineer+%7C+AI+Enthusiast;Cybersecurity+Explorer+%7C+Agile+Planner;Continuous+Learner+%26+Problem+Solver;Growing+Every+Day+%F0%9F%8C%B1)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=BS+Computer+Science+Student;Aspiring+Cloud+Security+Engineer;Cybersecurity+%7C+Python+%7C+Linux;Continuous+Learner+%26+Problem+Solver)](https://git.io/typing-svg)
 
 ---
 
-**Passionate about building intelligent software, exploring modern cybersecurity, and applying agile engineering principles to solve real-world problems.**
+**BS Computer Science student at Sukkur IBA University, building a foundation in cybersecurity, defensive security, Python and Linux, with a long-term goal of Cloud Security Engineering.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rimsha-ali-9693773b9/)
 [![GitHub](https://img.shields.io/badge/GitHub-rimshaali0001-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rimshaali0001)
@@ -17,9 +17,9 @@
 
 ## 🌱 About Me
 
-- 💻 **Software & App Development:** Building modern, user-centric applications like full-stack personal finance and expense trackers.
+- 💻 **Software & App Development:** Building academic software projects, including a Java and MongoDB expense tracker.
 - 🤖 **Artificial Intelligence & Data:** Deepening my practical knowledge through comprehensive **AI Professional Certificate** programs and hands-on projects.
-- 🛡️ **Cybersecurity & Systems:** Studying foundational and advanced cybersecurity principles, network security, and defensive notes.
+- 🛡️ **Cybersecurity & Systems:** Studying cybersecurity fundamentals, network security and defensive practices, while building toward cloud security.
 - 🔄 **Agile & Software Practices:** Experienced with Agile project management, Sprint planning, and structured development workflows (`lab-agile-planning`).
 - 📈 **Philosophy:** Consistent growth, technical discipline, and turning complex concepts into well-documented, clean code.
 
@@ -29,8 +29,8 @@
 
 | Repository | Description | Highlights / Tags |
 | :--- | :--- | :--- |
-| **[💰 personal-expense-tracker](https://github.com/rimshaali0001/personal-expense-tracker)** | A streamlined application to track daily expenses, categorize transactions, and visualize financial habits. | `Python` `SQL` `Web/UI` `Personal Finance` |
-| **[🤖 AI-Professional-Certificates-Notes](https://github.com/rimshaali0001/AI-Professional-Certificates-Notes)** | Curated, structured documentation and code notes covering foundational and applied Artificial Intelligence concepts. | `Artificial Intelligence` `Machine Learning` `Notes` |
+| **[💰 Personal Expense Tracker](https://github.com/rimshaali0001/personal-expense-tracker-)** | A Java desktop application to record, view and categorize expenses, with MongoDB data storage. | `Java` `MongoDB` `Personal Finance` |
+| **[🤖 AI Professional Certificate Notes](https://github.com/rimshaali0001/AI-Proffesional-Certificates-Notes)** | Curated, structured documentation and code notes covering foundational and applied Artificial Intelligence concepts. | `Artificial Intelligence` `Machine Learning` `Notes` |
 | **[🛡️ Cybersecurity-Notes](https://github.com/rimshaali0001/Cybersecurity-Notes)** | Comprehensive study materials and practical insights into cybersecurity protocols, threat analysis, and systems defense. | `Cybersecurity` `Network Security` `Documentation` |
 | **[🔄 lab-agile-planning](https://github.com/rimshaali0001/lab-agile-planning)** | Practical laboratory workflows and documentation for Agile software engineering, sprint cycles, and task planning. | `Agile` `Scrum` `Project Management` |
 
@@ -82,7 +82,7 @@
 
 ## 🤝 Let's Connect!
 
-- 💬 **Open for opportunities & collaborations:** Seeking roles and discussions in Software Development, Artificial Intelligence, Cybersecurity, and Agile Engineering.
+- 💬 **Open for opportunities & collaborations:** Seeking cybersecurity internships, SOC/defensive security learning opportunities and cloud security projects.
 - 💼 **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/rimsha-ali-9693773b9/)
 
 ---
